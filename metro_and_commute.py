@@ -76,7 +76,6 @@ def remove_blank_metro_fare_entries(entries: list):
     """
     return [entry for entry in entries if entry.strip()]
 
-
 def biggest_metro_fare_change(changes: list):
     """
     `changes` holds signed numbers (which can be negative). Return the largest number in
@@ -87,13 +86,11 @@ def biggest_metro_fare_change(changes: list):
     """
     if not changes:
         return None
-    largest = 0
+    largest = changes[0]
     for change in changes:
         if change > largest:
             largest = change
     return largest
-
-
 def total_metro_fare_by_member(records: list):
     """
     Each item in `records` is a `[name, amount]` pair. Return a dictionary mapping each
