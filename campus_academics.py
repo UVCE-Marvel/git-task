@@ -32,7 +32,7 @@ def count_attendance_above_average(scores: list):
     avg = sum(scores) / len(scores)
     count = 0
     for score in scores:
-        if score >= avg:
+        if score > avg:
             count += 1
     return count
 

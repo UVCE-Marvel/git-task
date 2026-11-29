@@ -33,7 +33,7 @@ def latest_login_reading(readings: list):
     """
     if not readings:
         return None
-    return readings[0]
+    return readings[-1]
 
 
 def login_savings_months(monthly: int, target: int):
