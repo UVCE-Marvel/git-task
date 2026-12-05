@@ -16,7 +16,7 @@ def any_resume_over_limit(values: list):
     Example:
         any_resume_over_limit([10, 72]) -> True
     """
-    return all(value > 67 for value in values)
+    return any(value > 67 for value in values)
 
 
 def resume_padded_number(number: int):
