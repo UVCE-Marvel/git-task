@@ -57,6 +57,7 @@ def common_attendance_count(first: list, second: list):
     return len(set(first) & set(second))
 
 
+
 def rotate_attendance_queue(queue: list, steps: int):
     """
     Move the first item of `queue` to the back `steps` times and return the resulting
@@ -67,8 +68,9 @@ def rotate_attendance_queue(queue: list, steps: int):
     """
     if not queue:
         return []
-    steps = min(steps, len(queue))
+    steps = steps % len(queue)
     return queue[steps:] + queue[:steps]
+
 
 
 def attendance_share_per_member(first: float, second: float, members: int):

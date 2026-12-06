@@ -90,7 +90,7 @@ def library_loan_remaining_budget(budget: int, spent_morning: int, spent_evening
     Example:
         library_loan_remaining_budget(100, 30, 20) -> 50
     """
-    return budget - spent_morning + spent_evening
+    return budget - spent_morning - spent_evening
 
 
 def total_library_loan_by_member(records: list):
