@@ -346,7 +346,7 @@ def hackathon_distinct_total(first: list, second: list):
     Example:
         hackathon_distinct_total(['a', 'b'], ['b', 'c']) -> 3
     """
-    return len(set(first)) + len(set(second))
+    return len(set(first) | set(second))
 
 
 def hackathon_remaining_budget(budget: int, spent_morning: int, spent_evening: int):
