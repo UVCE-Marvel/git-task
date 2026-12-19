@@ -170,7 +170,7 @@ def smallest_metro_trip_positive(numbers: list):
     Example:
         smallest_metro_trip_positive([-5, 0, 8, 3]) -> 3
     """
-    positives = [n for n in numbers if n >= 0]
+    positives = [n for n in numbers if n > 0]
     if not positives:
         return None
     return min(positives)

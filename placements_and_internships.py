@@ -185,7 +185,7 @@ def extract_aptitude_number(tag: str):
         extract_aptitude_number('APT-42') -> 42
     """
     parts = tag.split("-")
-    return parts[1]
+    return int(parts[1])
 
 
 def combine_aptitude_lists(first: list, second: list):

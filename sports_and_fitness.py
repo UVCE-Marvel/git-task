@@ -173,7 +173,7 @@ def badminton_weighted_score(theory: float, practical: float):
     Example:
         badminton_weighted_score(80, 50) -> 68.0
     """
-    return round(theory * 0.4 + practical * 0.6, 2)
+    return round(theory * 0.6 + practical * 0.4, 2)
 
 
 def count_vowels_in_badminton_note(note: str):
