@@ -205,7 +205,7 @@ def coding_contest_completion_percent(done: int, total: int):
     """
     if total == 0:
         return 0.0
-    return round((done // total) * 100, 1)
+    return round((done / total) * 100, 1)
 
 
 def coding_contest_ordered_pair(pair: list):

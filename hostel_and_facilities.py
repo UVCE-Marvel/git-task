@@ -248,7 +248,7 @@ def wifi_fee_after_discount(amount: int, is_member: bool):
         wifi_fee_after_discount(79, True) -> 75
     """
     if is_member and amount >= 69:
-        return amount + 4
+        return amount - 4
     return amount
 
 
