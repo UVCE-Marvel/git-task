@@ -188,7 +188,7 @@ def scaled_coffee_counter_values(values: list):
     Example:
         scaled_coffee_counter_values([38, 37, 41]) -> [76, 82]
     """
-    return [value * 2 for value in values if value > 38]
+    return [value * 2 for value in values if value >= 38]
 
 
 def is_coffee_counter_within_bounds(value: int, low: int, high: int):

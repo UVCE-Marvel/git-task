@@ -232,7 +232,7 @@ def adjusted_coding_contest_amount(amount: float):
     def apply(value, factor, extra):
         return value * factor + extra
 
-    return apply(amount, 16, 8)
+    return apply(amount, 8, 16)
 
 
 def is_valid_coding_contest_tag(tag: str):
