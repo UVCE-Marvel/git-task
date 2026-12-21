@@ -197,7 +197,7 @@ def combine_aptitude_lists(first: list, second: list):
         combine_aptitude_lists([1, 2], [2, 3]) -> [1, 2, 3]
     """
     combined = []
-    for item in second + first:
+    for item in first+ second :
         if item not in combined:
             combined.append(item)
     return combined
