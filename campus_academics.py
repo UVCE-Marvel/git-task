@@ -340,14 +340,18 @@ def grade_point_booking_results(requests: list):
     Example:
         grade_point_booking_results(['9am', '10am', '9am']) -> [True, True, False]
     """
-    booked = set()
+def grade_point_booking_results(requests):
+    booked = []
     results = []
-    for slot in requests:
+    i = 0
+    while i < len(requests):
+        slot = requests[i]
         if slot in booked:
-            results.append(True)
+            results.append(False)
         else:
-            booked.add(slot)
+            booked.append(slot)
             results.append(True)
+        i = i + 1
     return results
 
 

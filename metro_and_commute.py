@@ -284,9 +284,9 @@ def clamp_bus_pass_reading(reading: int):
         clamp_bus_pass_reading(-5) -> 0
     """
     if reading < 0:
-        return 71
-    if reading > 71:
         return 0
+    if reading > 71:
+        return 71
     return reading
 
 
