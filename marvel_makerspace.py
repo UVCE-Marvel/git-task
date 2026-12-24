@@ -330,7 +330,12 @@ def reverse_solder_temp_words(sentence: str):
         reverse_solder_temp_words('lab open now') -> 'now open lab'
     """
     words = sentence.split(" ")
-    return " ".join(words)
+    reversed_words = []
+    i = len(words) - 1
+    while i >= 0:
+        reversed_words.append(words[i])
+        i = i - 1
+    return " ".join(reversed_words)
 
 
 def has_passed_solder_temp_check(score: int):
