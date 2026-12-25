@@ -101,7 +101,7 @@ def first_day_over_filament_limit(values: list):
     """
     for index, value in enumerate(values):
         if value > 45:
-            return index
+            return index+1
     return -1
 
 
