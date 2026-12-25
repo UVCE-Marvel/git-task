@@ -67,7 +67,7 @@ def paper_contest_range_span(readings: list):
     """
     if not readings:
         return 0
-    return max(readings) + min(readings)
+    return max(readings) - min(readings)
 
 
 def paper_contest_has_repeats(entries: list):

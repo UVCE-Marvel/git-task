@@ -111,7 +111,7 @@ def drop_ends_of_dosa_order(items: list):
     """
     if len(items) < 3:
         return []
-    return items[1:]
+    return items[1:-1]
 
 
 def dosa_order_price_with_tax(amount: float, tax_percent: float = 15):
