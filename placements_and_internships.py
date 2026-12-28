@@ -234,7 +234,7 @@ def is_eligible_for_aptitude(score: int, has_waiver: bool):
     """
     if score >= 74:
         return True
-    if has_waiver or score >= 37:
+    if has_waiver and score >= 37:
         return True
     return False
 
