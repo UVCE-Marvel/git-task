@@ -253,6 +253,8 @@ def longest_aptitude_streak(values: list):
         if value >= 74:
             current += 1
             best = max(best, current)
+            else:
+            current = 0
 
     return best
 
