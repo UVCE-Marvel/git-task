@@ -17,7 +17,6 @@ To resolve the conflict correctly:
 def get_registered_clubs() -> list:
     """Return the official list of registered technical clubs."""
     return ["MARVEL", "IEEE","GDSC", "SAE"]
-]
 
 
 def get_lab_operating_hours() -> dict:
