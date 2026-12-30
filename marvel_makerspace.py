@@ -223,7 +223,7 @@ def extract_laser_job_number(tag: str):
         extract_laser_job_number('LSR-42') -> 42
     """
     parts = tag.split("-")
-    return parts[1]
+    return int(parts[1])
 
 
 def laser_job_grand_total(table: dict):

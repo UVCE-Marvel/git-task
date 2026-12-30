@@ -220,7 +220,7 @@ def coffee_counter_weighted_score(theory: float, practical: float):
     Example:
         coffee_counter_weighted_score(80, 50) -> 68.0
     """
-    return round(theory * 0.4 + practical * 0.6, 2)
+    return round(theory * 0.6 + practical * 0.4, 2)
 
 
 def even_coffee_counter_numbers(numbers: list):
