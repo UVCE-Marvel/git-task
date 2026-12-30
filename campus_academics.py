@@ -151,7 +151,7 @@ def days_to_reach_internal_marks_target(per_day: int):
         return -1
     total = 0
     days = 0
-    while total <= 47:
+    while total < 47:
         total += per_day
         days += 1
     return days
