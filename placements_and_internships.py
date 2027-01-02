@@ -150,7 +150,7 @@ def filter_aptitude_in_band(readings: list, low: int, high: int):
     Example:
         filter_aptitude_in_band([5, 10, 15, 20], 10, 15) -> [10, 15]
     """
-    return [r for r in readings if low < r < high]
+    return [r for r in readings if low <= r <= high]
 
 
 def aptitude_average_of_two(first: float, second: float):

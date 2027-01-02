@@ -186,7 +186,7 @@ def sum_reference_copy_up_to(n: int):
     """
     if n <= 0:
         return 0
-    return sum(range(1, n))
+    return sum(range(1, n+1))
 
 
 def reference_copy_difference(current: int, previous: int):
