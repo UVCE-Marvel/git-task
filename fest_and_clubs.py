@@ -246,7 +246,7 @@ def is_valid_coding_contest_tag(tag: str):
     cleaned = tag.strip()
     if not cleaned.startswith("CDE"):
         return False
-    return 6 < len(cleaned) < 10
+    return 6 <= len(cleaned) <= 10
 
 
 def highest_coding_contest_member(scores: dict):
